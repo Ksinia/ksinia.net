@@ -5,19 +5,16 @@
   },
   "basics": {
     "name": "Ksenia Gulyaeva",
-    "label": "Software Engineer",
+    "label": "Full-Stack Software Engineer",
     "image": "https://ksinia.net/photo.jpg",
     "email": "xsenia.gulyaeva@gmail.com",
     "phone": "+31633636096",
-    "birth": {
-      "date": "1984-04-12"
-    },
     "url": "https://ksinia.net/cv/",
-    "summary": "Full-stack developer with 5+ years of experience building web applications in TypeScript, React, and Node.js. Currently at Cimpress, developing logistics systems that process tens of thousands of shipping calculations daily for B2C checkout flows. Previously built internal tooling at ABN AMRO with Neo4j graph database optimization. Career changer from procurement (2010-2019), started programming in 2019.",
+    "summary": "Full-stack software engineer with six years of experience building web applications in TypeScript, React and Node.js, currently working on logistics systems at Cimpress. Started programming in 2019 after nine years in procurement and order logistics.",
     "location": {
       "address": "",
-      "postalCode": "1059AW",
-      "city": "Amsterdam",
+      "postalCode": "",
+      "city": "Amsterdam area",
       "countryCode": "NL",
       "region": ""
     },
@@ -41,13 +38,13 @@
       "url": "https://cimpress.com",
       "location": "Amsterdam",
       "startDate": "2021-12-13",
-      "summary": "Full-stack development on Cimpress's mass customization platform, focusing on logistics systems that calculate shipping times and costs for B2B customers' checkout flows.",
+      "summary": "Full-stack development of logistics systems on Cimpress's mass customisation platform.",
       "highlights": [
         "Promoted to Software Engineer II in 2025.",
-        "Develop and maintain high-load shipping calculation API processing tens of thousands of requests daily, used in checkout flows across Cimpress's B2B customer network.",
-        "Built carrier contract management application (React frontend, Node.js/TypeScript backend) enabling logistics managers to configure shipping rates and rules.",
-        "Shipped multiple complex features solving specific logistics problems including rate calculation, carrier selection, and delivery time estimation.",
-        "Work across full stack: TypeScript, Node.js, React, Next.js, and C#."
+        "Develop and maintain the shipping calculation API used in checkout flows across Cimpress's B2B customer network; it processes tens of thousands of requests a day.",
+        "Built the carrier contract management application (React frontend, Node.js and TypeScript backend) that logistics managers use to configure shipping rates and rules.",
+        "Shipped rate calculation, carrier selection and delivery time estimation features.",
+        "Work across the full stack: TypeScript, Node.js, React, Next.js and C#."
       ]
     },
     {
@@ -57,12 +54,12 @@
       "location": "Amsterdam",
       "startDate": "2020-09-01",
       "endDate": "2021-12-01",
-      "summary": "Developed internal governance platform providing data insights for company leadership decision-making at the Netherlands' third-largest bank.",
+      "summary": "Developed an internal governance platform that provides data insights to company leadership, at the third-largest bank in the Netherlands.",
       "highlights": [
-        "Implemented full-stack features spanning frontend, backend, and Neo4j graph database.",
-        "Optimized Neo4j graph database queries for performance.",
-        "Improved E2E test stability by implementing industry best practices.",
-        "Collaborated cross-team on shared library development.",
+        "Implemented full-stack features spanning the frontend, the backend and a Neo4j graph database.",
+        "Optimised Neo4j queries for performance.",
+        "Improved the stability of the end-to-end test suite.",
+        "Worked with other teams on a shared library.",
         "Onboarded and integrated new data sources into the platform."
       ]
     },
@@ -72,20 +69,20 @@
       "location": "Moscow",
       "startDate": "2010-01-01",
       "endDate": "2019-05-01",
-      "summary": "Supplier management, price negotiation, and order logistics at consumer electronics and toy companies (Tesler Electronics, Paolo Conte, Revontuli Toys).",
+      "summary": "Supplier management, price negotiation and order logistics at consumer electronics and toy companies.",
       "highlights": []
     }
   ],
   "projects": [
     {
       "name": "Erudite",
-      "description": "Scrabble-like online multiplayer word game",
+      "description": "Multiplayer word game with real users (TypeScript, Node.js, React, React Native)",
       "url": "https://erudit.ksinia.net",
       "highlights": [
-        "Full-stack application: Node.js backend, React web frontend, React Native mobile app.",
+        "Node.js backend, React web frontend and React Native mobile app.",
         "Supports up to 8 players per room with real-time gameplay.",
-        "Managed production deployment, data schema migrations, and user feedback prioritization.",
-        "Active project with real users; ongoing maintenance and feature development."
+        "Managed production deployment, data schema migrations, and user feedback prioritisation.",
+        "Ongoing maintenance and feature development."
       ]
     }
   ],
@@ -102,8 +99,7 @@
       "area": "Psychology",
       "studyType": "Master's degree",
       "startDate": "2000-09-01",
-      "endDate": "2006-09-01",
-      "url": "https://www.msu.ru/en/"
+      "endDate": "2006-09-01"
     }
   ],
   "awards": [],
