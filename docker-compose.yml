@@ -21,9 +21,20 @@ services:
     ports:
       - "4000:4000"
 
+  # prints public/cv/gulyaeva.html to an A4 PDF next to it with headless Chromium. The page size,
+  # margins and zoom go into a temporary copy, so the published HTML stays as the theme builds it.
+  # The image is about 2 GB: after a tag change, pull it on the server before the next hook run.
   build-pdf:
-    image: pink33n/html-to-pdf
-    command: --url file:///workspace/gulyaeva.html --pdf gulyaeva.pdf
-    privileged: true
+    image: mcr.microsoft.com/playwright:v1.65.2-noble
+    user: "1000:1000"
+    environment:
+      - HOME=/tmp
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >-
+        sed 's|</head>|<style>@page{size:A4;margin:8mm}html{zoom:0.95}</style></head>|'
+        /workspace/gulyaeva.html > /tmp/cv.html &&
+        timeout 120 /ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell
+        --no-sandbox --no-pdf-header-footer --print-to-pdf=/workspace/gulyaeva.pdf file:///tmp/cv.html
     volumes:
       - ./public/cv:/workspace
