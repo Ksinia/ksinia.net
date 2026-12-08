@@ -35,6 +35,7 @@ services:
         sed 's|</head>|<style>@page{size:A4;margin:8mm}html{zoom:0.95}</style></head>|'
         /workspace/gulyaeva.html > /tmp/cv.html &&
         timeout 120 /ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell
-        --no-sandbox --no-pdf-header-footer --print-to-pdf=/workspace/gulyaeva.pdf file:///tmp/cv.html
+        --no-sandbox --no-pdf-header-footer --font-render-hinting=none
+        --print-to-pdf=/workspace/gulyaeva.pdf file:///tmp/cv.html
     volumes:
       - ./public/cv:/workspace
